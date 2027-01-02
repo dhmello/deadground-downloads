@@ -1,6 +1,6 @@
 # DEADGROUND: Survival Protocol – Privacy Policy
 
-Last updated: 1 January 2027
+Last updated: 2 January 2027
 
 DEADGROUND: Survival Protocol ("the game") is developed and published by DM CORE ("we"). This policy explains what data the game handles, how it is used, and how you can ask for it to be deleted. It covers the game on Windows and on Meta Quest.
 
@@ -30,6 +30,10 @@ DEADGROUND: Survival Protocol ("the game") is developed and published by DM CORE
 
 **Diagnostic logs.** The game writes technical logs (game version, device model, performance figures, errors) to a folder on your own device. They are never sent automatically. They reach us only if you choose to send them when reporting a problem.
 
+**Bug reports and suggestions.** From version 1.4.57 on you can write a bug report, a suggestion or feedback about playing in VR inside the game. Nothing is sent unless you press Send. The game sends your text to our account service together with the game version, the platform (Windows, Linux or Quest), whether you are playing in VR and the game language and, if you are signed in, your nick. Nothing else is attached: no logs, screenshots or device names. Our service passes the report on to a channel of our community server on Discord, operated by Discord Inc. (https://discord.com/privacy). Bug reports go to a channel that only our team can read and need no account. Suggestions and VR feedback need an account and are shown publicly there with your nick, so do not write personal information in them. Our service keeps a copy for 90 days after delivery and uses your IP address to limit how many reports can be sent.
+
+**Community link.** The Discord button in the game only opens our community invite in your web browser. The game sends nothing to Discord, and joining is your choice, under Discord's own terms and privacy policy.
+
 **Updates.** The game contacts our download servers to check for and download new versions. No personal data is sent in these requests beyond what any web request carries (IP address).
 
 ## Servers run by other people
@@ -48,11 +52,12 @@ The game is not directed at children under 13 (or the equivalent minimum age whe
 
 - On your device: until you delete the game or its data.
 - In the account service: account data until you ask us to delete the account.
+- Bug reports and suggestions: 90 days in our service after delivery; in our Discord channels until we remove them, or until you ask.
 - On the official servers: character and world data until the world is reset (at most 365 days); server logs only as long as needed to resolve complaints.
 
 ## Deleting your data
 
-You can ask us to delete your account and the data that the official servers hold about you (character, progress and log entries) by writing to **contato@dmcore.com.br** with your username or player name and the server you played on. Because we cannot read your e-mail address back, we may ask you to confirm that the account is yours. We will delete it within 30 days and confirm when it is done. Data stored on your own device is deleted by uninstalling the game or clearing its data. For data held by Epic Games or by Meta, use their own privacy tools.
+You can ask us to delete your account and the data that the official servers hold about you (character, progress and log entries), as well as reports and suggestions you sent, by writing to **contato@dmcore.com.br** with your username or player name and the server you played on. Because we cannot read your e-mail address back, we may ask you to confirm that the account is yours. We will delete it within 30 days and confirm when it is done. Data stored on your own device is deleted by uninstalling the game or clearing its data. For data held by Epic Games or by Meta, use their own privacy tools.
 
 ## Changes
 
